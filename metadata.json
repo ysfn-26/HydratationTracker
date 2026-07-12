@@ -1,0 +1,6 @@
+{
+  "name": "HydroTracker",
+  "description": "Une application de suivi d'hydratation moderne avec un cercle de progression fluide et un historique en temps réel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
